@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home | WrenchSploit</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">wrenchsploit_</a>
+      <nav>
+        <a href="index.html">home</a><a href="archive.html">notes</a
+        ><a href="projects.html">projects</a><a href="about.html">about</a
+        ><button id="theme">CRT</button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="stripe"></div>
+        <small>PERSONAL SITE / EST. 2026</small>
+        <h1>Hey, I'm WrenchSploit.</h1>
+        <p>
+          Former diesel mechanic, now a Windows and Linux sysadmin. I spend a
+          good amount of my free time working on security labs, writing scripts,
+          and learning how things work.
+        </p>
+        <p>
+          This is where I keep my notes, write-ups, and whatever else I'm
+          working on.
+        </p>
+      </section>
+      <div class="columns">
+        <section>
+          <small>// recent notes</small
+          ><a
+            class="entry"
+            data-search="A few notes on Redis fundamentals Redis, redis-cli, and what to look for when reviewing a deployment."
+            href="articles/redis.html"
+            ><small>fundamentals / draft</small>
+            <h2>A few notes on Redis</h2>
+            <p>
+              Redis, redis-cli, and what to look for when reviewing a
+              deployment.
+            </p></a
+          ><a
+            class="entry"
+            data-search="Common ports and services fundamentals A quick reference for ports I keep running into."
+            href="articles/ports.html"
+            ><small>fundamentals / draft</small>
+            <h2>Common ports and services</h2>
+            <p>A quick reference for ports I keep running into.</p></a
+          ><a
+            class="entry"
+            data-search="Building WrenchIntel projects Working on a Python CLI for vulnerability and threat intelligence."
+            href="articles/wrenchintel.html"
+            ><small>projects / draft</small>
+            <h2>Building WrenchIntel</h2>
+            <p>
+              Working on a Python CLI for vulnerability and threat intelligence.
+            </p></a
+          ><a
+            class="entry"
+            data-search="Homelab setup field notes Hardware, virtualization, and network segmentation."
+            href="articles/homelab.html"
+            ><small>field notes / draft</small>
+            <h2>Homelab setup</h2>
+            <p>Hardware, virtualization, and network segmentation.</p></a
+          >
+          <p><a href="archive.html">view all notes →</a></p>
+        </section>
+        <aside>
+          <small>// directory</small>
+          <p><a href="archive.html?category=fundamentals">fundamentals/</a></p>
+          <p><a href="archive.html?category=write-ups">write-ups/</a></p>
+          <p><a href="projects.html">projects/</a></p>
+          <p><a href="archive.html?category=field%20notes">field-notes/</a></p>
+          <small>// currently</small>
+          <p>Working on WrenchIntel.</p>
+          <p>Learning more about offensive security.</p>
+          <small>// elsewhere</small>
+          <p>GitHub<br />X / Twitter</p>
+        </aside>
+      </div>
+      <section class="terminal">
+        <div class="bar">
+          <span>guest@wrenchsploit:~</span
+          ><button id="minimize" aria-label="Toggle hidden game">[ - ]</button>
+        </div>
+        <div id="console" aria-live="polite">type 'help' if you're bored.</div>
+        <form id="shell">
+          <label for="cmd">$</label
+          ><input id="cmd" autocomplete="off" aria-label="Terminal command" />
+        </form>
+        <div id="game" hidden>
+          <p>Minesweeper / 4 mines</p>
+          <div id="board"></div>
+          <p id="gameStatus"></p>
+          <button id="reset">Restart</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© 2026 wrenchsploit</span
+      ><span>built with html, css &amp; a little js.</span
+      ><button id="scan">Scanlines</button>
+    </footer>
+  </body>
+</html>
